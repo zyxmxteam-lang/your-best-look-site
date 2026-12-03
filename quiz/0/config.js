@@ -6,7 +6,7 @@ window.YBL = {
   // Checkout de Hotmart. Al botón se le agregan los UTM de la visita + sck=quizHE_<estilo>_<intro>
   HOTMART_URL: "https://pay.hotmart.com/Y108122830M",
 
-  PRICE: "$80 USD",
+  PRICE: "$47 USD",
   PRICE_BEFORE: "$691 USD",
   GUARANTEE_DAYS: 7,
 

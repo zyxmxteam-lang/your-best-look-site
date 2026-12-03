@@ -566,7 +566,7 @@
     var dolor = ans.dolor ? ans.dolor.v : "todo";
     try { localStorage.setItem("ybl_quiz_he", JSON.stringify({ estilo: r.id, estacion: r.est, intro: route.id, t: Date.now() })); } catch (e) {}
     track("Lead", { content_name: "Quiz YBL HE · " + S.name, content_category: "quiz", value: 0, currency: "USD" });
-    track("ViewContent", { content_name: "Your Best Look", content_category: "quiz", content_ids: ["YBL"], content_type: "product", value: parseFloat(String(C.PRICE || "").replace(/[^\d.]/g, "")) || 80, currency: "USD", quiz: "0", estilo: r.id, intro: route.id });
+    track("ViewContent", { content_name: "Your Best Look", content_category: "quiz", content_ids: ["YBL"], content_type: "product", value: parseFloat(String(C.PRICE || "").replace(/[^\d.]/g, "")) || 47, currency: "USD", quiz: "0", estilo: r.id, intro: route.id });
     track("QuizResult", { estilo: r.id, estacion: r.est, tipo: r.talla, intro: route.id, dolor: dolor, edad: ans.edad && ans.edad.v, lista: ans.lista && ans.lista.v }, true);
 
     var qs = location.search.replace(/^\?/, "").replace(/(^|&)(intro|debug|preview)=[^&]*/g, "").replace(/^&/, "");
@@ -635,7 +635,7 @@
       "<li><span>Depuración de clóset<small>Aprovecha lo que ya tienes</small></span><em>$97</em></li>" +
       "<li><span>Cuaderno de trabajo por módulo<small>Tu instructivo, siempre a la mano</small></span><em>$47</em></li>" +
       "<li><span>Acceso de por vida<small>Sin suscripción, sin app, sin caducidad</small></span><em>Incluido</em></li></ul>" +
-      '<div class="price"><p class="price__k">Valor total</p><p class="price__was">' + C.PRICE_BEFORE + '</p><p class="price__k" style="color:var(--pink)">Tu acceso hoy · pago único</p><p class="price__now">' + C.PRICE.replace(" USD", "") + '<small> USD</small></p><p class="price__note">Un solo pago · Acceso inmediato y de por vida</p></div>' +
+      '<div class="price"><p class="price__k">Valor total</p><p class="price__was">' + C.PRICE_BEFORE + '</p><p class="price__k" style="color:var(--pink)">Solo por tiempo limitado · pago único</p><p class="price__now">' + C.PRICE.replace(" USD", "") + '<small> USD</small></p><p class="price__note">Un solo pago · Acceso inmediato y de por vida</p></div>' +
       '<div class="offer__cta"><a class="btn btn--xl" data-checkout href="' + url + '"><span class="btn__t">' + btnTxt + "</span>" + ARROW + "</a>" +
       '<div class="trustb"><div>' + LOCK + '<span>Pago seguro<small>Encriptado SSL 256-bit</small></span></div><div>' + SHIELD + '<span>Checkout Hotmart<small>Plataforma verificada</small></span></div>' +
       "<div>" + EYEOFF + '<span>Datos confidenciales<small>Nunca se comparten</small></span></div><div>' + BOLT + '<span>Acceso inmediato<small>Directo a tu correo</small></span></div></div>' +
@@ -669,7 +669,7 @@
     back.hidden = true; $("#stepcount").textContent = "";
     window.scrollTo(0, 0);
     observe(res);
-    $$("[data-checkout]").forEach(function (a) { a.setAttribute("href", url); a.addEventListener("click", function () { track("InitiateCheckout", { content_name: "Your Best Look", value: 80, currency: "USD", estilo: r.id, intro: route.id }); }); });
+    $$("[data-checkout]").forEach(function (a) { a.setAttribute("href", url); a.addEventListener("click", function () { track("InitiateCheckout", { content_name: "Your Best Look", value: parseFloat(String(C.PRICE || "").replace(/[^\d.]/g, "")) || 47, currency: "USD", estilo: r.id, intro: route.id }); }); });
     typewriter($("#tw"), I.q);
     setupPlayer(VV);
     $("#r-again").addEventListener("click", restart);

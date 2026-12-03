@@ -19,8 +19,8 @@ window.YBL = {
   // En el guion, la oferta empieza en 5:50 (350 s).
   REVEAL_AT: 350,
 
-  PRICE: "$80 USD",
+  PRICE: "$47 USD",
   // Precio anterior que aparece tachado (vacío = no se muestra)
-  PRICE_BEFORE: "$89 USD",
+  PRICE_BEFORE: "$47 USD",
   GUARANTEE_DAYS: 7
 };
