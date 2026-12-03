@@ -516,3 +516,33 @@ b, strong { font-weight: 700; color: var(--ink); }
 .legal__z { margin-top: 18px !important; font: 500 9.5px/1 var(--sans); letter-spacing: .06em; color: var(--dim); opacity: .55; }
 .legal__z a { color: inherit; text-decoration: none; border-bottom: 1px solid currentColor; }
 #quiz .stage > .q__k { display: none; }
+
+/* Oferta bajo el VSL */
+.vdeal { position: relative; margin: 26px auto 0; max-width: 520px; padding: 26px 22px 22px; border-radius: 26px; text-align: center;
+  background: linear-gradient(180deg, rgba(61, 26, 57, .55), rgba(13, 8, 13, .9)); border: 1px solid var(--line2);
+  box-shadow: 0 30px 70px -30px rgba(185, 91, 168, .55), inset 0 1px 0 rgba(255, 255, 255, .06); }
+.vdeal__flag { display: inline-flex; align-items: center; gap: 9px; margin: 0 0 16px; padding: 9px 15px; border-radius: 99px;
+  font: 900 11.5px/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: #1a0d18;
+  background: linear-gradient(135deg, var(--gold), #f6e2bb); box-shadow: 0 8px 24px -10px rgba(236, 210, 159, .7); }
+.vdeal__flag i { width: 7px; height: 7px; border-radius: 50%; background: #c2185b; animation: ping 1.6s infinite; }
+.vdeal__line { margin: 0 auto; max-width: 30ch; font: 500 clamp(17px, 4.4vw, 19px)/1.4 var(--sans); color: var(--txt); }
+.vdeal__line b { font: italic 500 1.18em/1 var(--serif); color: var(--pink); letter-spacing: -.01em; }
+.vdeal__price { display: flex; align-items: baseline; justify-content: center; gap: 12px; margin: 10px 0 18px; }
+.vdeal__price s { font: 700 24px/1 var(--sans); color: var(--dim); text-decoration-thickness: 2px; text-decoration-color: rgba(255, 90, 122, .8); }
+.vdeal__price span { font: 900 clamp(64px, 18vw, 84px)/.95 var(--sans); letter-spacing: -.05em;
+  background: linear-gradient(180deg, #fff 30%, var(--pink)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.vdeal__price small { font: 800 15px/1 var(--sans); color: var(--mut); letter-spacing: .04em; }
+.vdeal__btn { --h: 70px; padding: 12px 26px; }
+.vdeal__btn .btn__t { font-size: clamp(16.5px, 4.3vw, 19px); line-height: 1.2; }
+.vdeal__note { margin: 14px 0 0; font: 600 13px/1.4 var(--sans); color: var(--mut); }
+.vdeal__btn .btn__t { text-wrap: balance; }
+.vdeal__btn .nw { white-space: nowrap; }
+@media (max-width: 420px) {
+  .vdeal { padding: 22px 16px 18px; }
+  .vdeal__flag { font-size: 10.5px; letter-spacing: .1em; padding: 9px 13px; white-space: nowrap; }
+  .vdeal__btn { padding: 12px 20px; }
+}
+.vdeal .nw { white-space: nowrap; }
+.vdeal__line em { display: block; margin-bottom: 4px; font: 900 13px/1.3 var(--sans); font-style: normal; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+@media (max-width: 420px) { .vdeal__flag { font-size: 11px; letter-spacing: .16em; } }
+.vdeal__line em { font-size: 12.5px; letter-spacing: .1em; white-space: nowrap; }

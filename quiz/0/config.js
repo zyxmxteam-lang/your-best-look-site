@@ -8,6 +8,7 @@ window.YBL = {
 
   PRICE: "$47 USD",
   PRICE_BEFORE: "$691 USD",
+  PRICE_REGULAR: "$80 USD", // precio normal que menciona el VSL; se muestra tachado bajo el video
   GUARANTEE_DAYS: 7,
 
   // Pixel de Meta. Vacío = no se dispara nada (recomendado mientras sea prueba interna).

@@ -584,7 +584,12 @@
       '<p class="vsl__quote"><span class="tw" id="tw"></span></p><p class="vsl__who">— Luzma · ' + I.label + "</p>" +
       '<div class="player" id="player"><button class="player__poster" type="button" aria-label="Reproducir el video de Luzma"><img src="' + (C.VSL_POSTER || W + "luzma.webp") + '" alt=""><span class="player__play"><svg width="28" height="32" viewBox="0 0 26 30"><path d="M0 0l26 15L0 30z" fill="#fff"/></svg></span>' +
       '<span class="player__cap"><span class="chunk">' + (n ? n.toUpperCase() + ", " : "") + "<b>DALE PLAY</b></span><small>Tu clase privada · " + S.name + "</small></span></button></div>" +
-      '<p class="fine">Activa el sonido · Al final Luzma te dice cómo seguir</p></section>' +
+      '<p class="fine">Activa el sonido · Al final Luzma te dice cómo seguir</p>' +
+      '<div class="vdeal"><p class="vdeal__flag"><i></i>Oferta exclusiva</p>' +
+      '<p class="vdeal__line"><em>Únicamente por tiempo limitado</em> Obtén acceso instantáneo y de por vida a <b class="nw">Your Best Look</b> por tan solo</p>' +
+      '<p class="vdeal__price"><s>' + String(C.PRICE_REGULAR || "$80").replace(" USD", "") + '</s><span>' + C.PRICE.replace(" USD", "") + '</span><small>USD</small></p>' +
+      '<a class="btn btn--xl btn--block vdeal__btn" data-checkout href="' + url + '"><span class="btn__t">Obtener acceso instantáneo <span class="nw">a Your Best Look</span></span>' + ARROW + "</a>" +
+      '<p class="vdeal__note">Pago único · Garantía de ' + (C.GUARANTEE_DAYS || 7) + ' días · <span class="nw">Pago seguro con Hotmart</span></p></div></section>' +
 
       // 2. Su estilo
       '<header class="rh"><div class="wall">' + wallHTML(5) + '</div><div class="rh__in">' +
