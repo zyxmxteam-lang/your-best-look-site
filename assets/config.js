@@ -21,6 +21,6 @@ window.YBL = {
 
   PRICE: "$47 USD",
   // Precio anterior que aparece tachado (vacío = no se muestra)
-  PRICE_BEFORE: "$47 USD",
+  PRICE_BEFORE: "$80 USD",
   GUARANTEE_DAYS: 7
 };
